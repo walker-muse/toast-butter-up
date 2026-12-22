@@ -1,0 +1,28 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{graphicx,booktabs,tabularx,amsmath,hyperref,float}
+\title{The Toast Butter Up Problem}
+\author{Walker}
+\date{AI written desk study, December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Chance dropped toast lands butter up depends on drop method. Thrown toast is about 50 percent butter up. Toast sliding off a table or plate is about 38 percent butter up in large school experiment, 62 percent butter down. Mechanism is rotation timing, not butter weight. Edge pivot starts spin, ordinary table height allows about half turn, butter up becomes butter down. Taller drop near 3 m allows full turn and returns toward butter up. Fast flick above about 1.6 m/s reduces pivot spin and raises butter up chance. Murphy law is table geometry.
+\end{abstract}
+\section{Evidence}
+Matthews modelled tumbling toast in 1995 and won Ig Nobel Prize in Physics in 1996. Butter mass about 4 g against toast about 35 g, spread thin and soaked into crumb, negligible for moment of inertia. BBC QED tossed toast about 300 times in 1991 and found about half butter down. Schools experiment in 2001 involved over 1,000 children and over 21,000 drops across experiments, with main slide result 6,101 of 9,821 butter down, 62.1 percent. Reports vary in total count split, so exact denominator carries caveat. Above about 2.4 m, reported butter down fell to about 47 percent.
+\section{Method}
+Simulation uses Matthews angular velocity form $\omega^2=(6g/a)[\eta/(1+3\eta^2)]\sin\phi$, where $a$ is half length, $\eta$ overhang parameter and $\phi$ detachment angle. Free fall time from table height gives added rotation. Angular noise calibrated so ordinary table butter up matches empirical 38 percent. Noise is assumed and absorbs bounce, flex, air drag, plate motion and landing definition. Inputs labelled data or assumed in claims file.
+\begin{figure}[H]\centering\includegraphics[width=0.88\textwidth]{figures/fig_height.pdf}\caption{Model butter up probability rises with height toward full turn.}\end{figure}
+\section{Results}
+Ordinary table near 0.75 m gives model butter up 38 percent by calibration, matching experiment. Height 2.4 m gives about 49 percent. Height 3.0 m gives about 51 percent. Fast push at 1.6 m/s gives model about 51 percent butter up from ordinary table. Thrown toast remains 50 percent because initial orientation and spin randomise outcome.
+\begin{figure}[H]\centering\includegraphics[width=0.88\textwidth]{figures/fig_compare.pdf}\caption{Drop method decides probability.}\end{figure}
+\section{What could be wrong}
+School experiment was sponsored and reported through media and education journal, not raw laboratory dataset. Toast size, plate height, floor surface and bounce vary. Angular noise calibration is assumed. Butter could matter through adhesion on landing or plate friction, even if mass effect is negligible. Marked toast landing marked side down 58 percent in separate test suggests small or no butter specific effect.
+\section{Conclusion}
+Dropped toast lands butter up about 38 percent of time when it slides off ordinary table, about 50 percent when thrown, and better than half when flicked fast or dropped from near 3 m. To beat Murphy, push toast briskly or eat at unreasonable altitude.
+\section*{Appendix: reproducing the results}
+Folder holds model, figures, results, claims file and build script. \texttt{build.sh} runs model and compiles PDF.
+\section*{References}
+Matthews, Tumbling toast, Murphy's Law and fundamental constants, European Journal of Physics, 1995. Matthews, Testing Murphy's Law, School Science Review, 2001. BBC Science Focus summary.
+\end{document}

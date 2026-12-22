@@ -1,0 +1,52 @@
+[
+  {
+    "height_m": 0.45,
+    "butter_up": 0.38378,
+    "median_angle_deg": 146.61550487761863
+  },
+  {
+    "height_m": 0.75,
+    "butter_up": 0.38005,
+    "median_angle_deg": 174.14571261122973
+  },
+  {
+    "height_m": 1.0,
+    "butter_up": 0.39131000000000005,
+    "median_angle_deg": 192.26912830710472
+  },
+  {
+    "height_m": 1.5,
+    "butter_up": 0.4301425,
+    "median_angle_deg": 222.5784720441195
+  },
+  {
+    "height_m": 2.4,
+    "butter_up": 0.485015,
+    "median_angle_deg": 265.4482494686265
+  },
+  {
+    "height_m": 3.0,
+    "butter_up": 0.5102925,
+    "median_angle_deg": 289.3165534654503
+  },
+  {
+    "speed_m_s": 0.1,
+    "butter_up": 0.37738499999999997,
+    "median_angle_deg": 173.9290047711579
+  },
+  {
+    "speed_m_s": 0.8,
+    "butter_up": 0.43917249999999997,
+    "median_angle_deg": 114.31765368058674
+  },
+  {
+    "speed_m_s": 1.6,
+    "butter_up": 0.51224,
+    "median_angle_deg": 87.01694068485466
+  },
+  {
+    "speed_m_s": 2.5,
+    "butter_up": 0.54106,
+    "median_angle_deg": 75.61134554875429
+  }
+]
